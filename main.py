@@ -6,7 +6,7 @@ ENTRY = (
     "lit by [LIGHT: softbox key left + fill + rim / diffused window], "
     "shot on [LENS: 85mm f/8 / 50mm f/5.6], [STYLE: clean e-commerce / lifestyle editorial], "
     "centered, square crop, sharp label, true colors, soft shadow, generous negative space, "
-    "no props, no hands, no text overlay.' "
+    "no props, no hands, no text overlay, no watermark.' "
     "EXAMPLE: 'Matte black insulated bottle, 45-degree hero angle, on seamless warm-beige sweep, "
     "softbox key left with gentle rim light, 85mm f/8, clean e-commerce style, centered, square crop, "
     "sharp logo, true colors, soft shadow, negative space, no props, no hands, no text.'"
